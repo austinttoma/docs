@@ -1,0 +1,131 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "STGNN",
+  "theme": "aspen",
+  "colors": {
+    "primary": "#4A90E2",
+    "light": "#7AB8F5",
+    "dark": "#2E5C8A"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/austinttoma/STGNN"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/austinttoma/STGNN"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/overview",
+              "concepts/architecture",
+              "concepts/spatiotemporal-modeling",
+              "concepts/graph-neural-networks",
+              "concepts/temporal-prediction"
+            ]
+          },
+          {
+            "group": "Data & Setup",
+            "pages": [
+              "data/data-requirements",
+              "data/data-preparation",
+              "data/adni-dataset",
+              "data/tadpole-format"
+            ]
+          },
+          {
+            "group": "Training Guide",
+            "pages": [
+              "training/training-overview",
+              "training/configuration",
+              "training/model-architectures",
+              "training/cross-validation",
+              "training/class-imbalance"
+            ]
+          },
+          {
+            "group": "Model Components",
+            "pages": [
+              "models/gnn-encoder",
+              "models/temporal-predictor",
+              "models/pooling-strategies",
+              "models/loss-functions"
+            ]
+          },
+          {
+            "group": "Advanced Features",
+            "pages": [
+              "advanced/time-aware-prediction",
+              "advanced/pretraining",
+              "advanced/dynamic-connectivity",
+              "advanced/hyperparameter-tuning"
+            ]
+          },
+          {
+            "group": "Results & Evaluation",
+            "pages": [
+              "evaluation/metrics",
+              "evaluation/conversion-analysis",
+              "evaluation/performance"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Datasets",
+            "pages": [
+              "api/fc-adni-dataset",
+              "api/dfc-adni-dataset",
+              "api/temporal-dataloader"
+            ]
+          },
+          {
+            "group": "Models",
+            "pages": [
+              "api/graph-neural-network",
+              "api/dynamic-graph-neural-network",
+              "api/temporal-predictor",
+              "api/gru-predictor",
+              "api/rnn-predictor"
+            ]
+          },
+          {
+            "group": "Loss & Training",
+            "pages": [
+              "api/focal-loss",
+              "api/graph-converter"
+            ]
+          },
+          {
+            "group": "Utilities",
+            "pages": [
+              "api/temporal-gap-processor",
+              "api/conversion-analyzer",
+              "api/utils"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
